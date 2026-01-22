@@ -1,0 +1,7 @@
+# Project exclude paths
+/api/target/
+/business/target/
+/db-schema/target/
+/deployable/target/
+/repository/target/
+/service/target/

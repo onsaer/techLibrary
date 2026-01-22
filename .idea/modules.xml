@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/api/api.iml" filepath="$PROJECT_DIR$/api/api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/db-schema/db-schema.iml" filepath="$PROJECT_DIR$/db-schema/db-schema.iml" />
+      <module fileurl="file://$PROJECT_DIR$/deployable/deployable.iml" filepath="$PROJECT_DIR$/deployable/deployable.iml" />
+      <module fileurl="file://$PROJECT_DIR$/repository/repository.iml" filepath="$PROJECT_DIR$/repository/repository.iml" />
+      <module fileurl="file://$PROJECT_DIR$/service.iml" filepath="$PROJECT_DIR$/service.iml" />
+    </modules>
+  </component>
+</project>
