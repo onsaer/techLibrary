@@ -1,4 +1,4 @@
-package be.smals.techlibrary.repository;
+package be.smals.techlibrary.repository.entity;
 
 public enum BookStatus {
     DISPONIBLE,
