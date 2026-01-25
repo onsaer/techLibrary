@@ -7,8 +7,14 @@ servers:
   - url: http://localhost:8080
     description: Serveur de développement local
 
+tags:
+  - name: Borrowers
+    description: xxx
+  - name: Books
+    description: xxx
+
 paths:
-  /api/borrowers:
+  /borrowers:
     get:
       summary: Lister les emprunteurs
       description: Récupère la liste de tous les emprunteurs enregistrés.
@@ -47,7 +53,7 @@ paths:
         '400':
           description: Données invalides
 
-  /api/books:
+  /books:
     get:
       summary: Lister les livres
       description: Récupère la liste de tous les livres. Si un livre est emprunté, les informations de l'emprunteur sont incluses.
@@ -86,7 +92,7 @@ paths:
         '400':
           description: Données invalides
 
-  /api/books/{bookId}/borrow/{borrowerId}:
+  /books/{bookId}/borrow/{borrowerId}:
     post:
       summary: Emprunter un livre
       description: Assigne un livre disponible à un emprunteur. Vérifie les règles métier (disponibilité, quota).

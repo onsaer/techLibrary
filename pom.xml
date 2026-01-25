@@ -48,12 +48,22 @@
             <dependency>
                 <groupId>be.smals.techlibrary</groupId>
                 <artifactId>service</artifactId>
-                <version>1.0.0-SNAPSHOT</version>
+                <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>be.smals.techlibrary</groupId>
                 <artifactId>business</artifactId>
-                <version>1.0.0-SNAPSHOT</version>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>be.smals.techlibrary</groupId>
+                <artifactId>api</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>be.smals.techlibrary</groupId>
+                <artifactId>repository</artifactId>
+                <version>${project.version}</version>
             </dependency>
 <!--            <dependency>-->
 <!--                <groupId>${project.groupId}</groupId>-->

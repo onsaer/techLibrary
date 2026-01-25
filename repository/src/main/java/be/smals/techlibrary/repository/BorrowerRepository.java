@@ -1,6 +1,5 @@
-package com.techlibrary.repository;
+package be.smals.techlibrary.repository;
 
-import com.techlibrary.entity.Borrower;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

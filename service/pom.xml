@@ -16,6 +16,10 @@
     <dependencies>
         <dependency>
             <groupId>be.smals.techlibrary</groupId>
+            <artifactId>api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>be.smals.techlibrary</groupId>
             <artifactId>business</artifactId>
         </dependency>
     </dependencies>
